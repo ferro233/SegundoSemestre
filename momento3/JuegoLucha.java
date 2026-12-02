@@ -11,8 +11,8 @@ public class JuegoLucha {
     }
 
     public void iniciarPelea() {
-        System.out.println("\nLa pelea comienza entre " + jugador1.getNombre()
-                + " y " + jugador2.getNombre() + "...\n");
+        System.out.println("La pelea comienza entre " + jugador1.getNombre()
+                + " y " + jugador2.getNombre() + "...");
 
         while (jugador1.estaVivo() && jugador2.estaVivo()) {
             turno(jugador1, jugador2);
@@ -33,7 +33,7 @@ public class JuegoLucha {
                 + defensor.getNombre() + ": " + defensor.getPuntosDeVida());
         atacante.atacar(defensor);
         System.out.println(defensor.getNombre() + " ahora tiene "
-                + defensor.getPuntosDeVida() + " puntos de vida.\n");
+                + defensor.getPuntosDeVida() + " puntos de vida");
     }
 
     // Crea el personaje segun la opcion elegida
